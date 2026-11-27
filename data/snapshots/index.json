@@ -208,5 +208,20 @@
     "etag": "\"83d0ff5719e4d90e792cbd21d9e52fde\"",
     "last_modified": "Thu, 12 Nov 2026 09:21:32 GMT",
     "s3_version_id": "4Hah.o33g2VNnimp2WCMn5Hv1eHEa9Dl"
+  },
+  {
+    "snapshot_id": "2026-11-27T23-30-57Z_e98f5c9a28a1",
+    "collected_at": "2026-11-27T23:30:57Z",
+    "source_url": "https://s3-ap-southeast-1.amazonaws.com/open-ws/weektimetable",
+    "sha256": "e98f5c9a28a1e4af77e46b6faa3e3d420aa5dfad8d3bac372aae5383ef145b31",
+    "path": "data/snapshots/raw/2026-11-27T23-30-57Z_e98f5c9a28a1.json.gz",
+    "content_length": 12903787,
+    "row_count": 23768,
+    "distinct_intake_count": 1242,
+    "minimum_event_date": "2026-11-23",
+    "maximum_event_date": "2026-12-05",
+    "etag": "\"0442df2d033d69e92ac7bbf2c1f2fb59\"",
+    "last_modified": "Fri, 27 Nov 2026 01:21:42 GMT",
+    "s3_version_id": "EBpo_VEtjrsMTkna_P0kB.EBP6VL2TEE"
   }
 ]
